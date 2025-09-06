@@ -1,0 +1,35 @@
+body{
+    text-align: center;
+    background-color: antiquewhite;
+}
+.btn{
+    width: 200px;
+    height: 200px;
+    display: inline-block;
+    margin: 20px;
+    border-radius: 20%;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+#green{
+    background-color: #63aac0
+}
+#red{
+    background-color:#d95980
+}
+#yellow{
+    background-color:  #f99b45
+}
+#blue{
+    background-color: #819ff9
+}
+.flash {
+    background: teal !important;
+    opacity: 1;
+    transition: background 0.4s, opacity 0.4s;
+}
+.userflash {
+    background: limegreen !important;
+    opacity: 1;
+    transition: background 0.4s, opacity 0.4s;
+}
